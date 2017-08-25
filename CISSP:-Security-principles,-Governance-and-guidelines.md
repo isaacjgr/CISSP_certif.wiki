@@ -1,10 +1,12 @@
-Security management
+# Security management
 
-- Confidentiality: Ensure unauthorized users don't access confidential information
+## Confidentiality: 
+
+Ensure unauthorized users don't access confidential information
 
 Implements access controls like Authentication, Identification and Encryption
 
-- Availability
+## Availability
 
-- Integrity
+## Integrity
 
