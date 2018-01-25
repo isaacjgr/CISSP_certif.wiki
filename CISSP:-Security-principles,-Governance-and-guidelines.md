@@ -6,7 +6,7 @@ Ensure unauthorized users don't access confidential information.
 
 Implements access controls like Authentication (), Identification and Encryption
 
-Categorize information to know who has access to which information, labeling 
+Categorize information to know who has access to which information, labeling (Public, general internal may require , specific restriction. 
 
 ## Availability
 
