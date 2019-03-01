@@ -18,3 +18,27 @@ Availability
 
 ## Risk
 
+# Risk reduction
+
+## Classify and Control
+
+Grouping subjects
+
+Grouping objects
+
+### Control
+
+Technical control
+
+Admin controls: policies monitoring, auditing
+
+Physical controls: physical guard, video cameras
+
+## Security Awareness Training
+
+## Ethical Hacking
+
+Test the security of the company systems
+
+
+
