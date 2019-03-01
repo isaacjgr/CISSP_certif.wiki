@@ -153,3 +153,36 @@ Uses:
 
 3. Proxy, Application Layer Gateways, 3rd gen. firewalls: Filtering by protocols as HTTP, FTP, or by applications.
 
+# VPN Virtual Private Networks
+
+Also called Tunnel. It privides encryption, confidentiality, integrity by using Hasing algorithm, authentication by using ID.
+
+## VPN types
+
+- Tunnel
+
+- Site to Site Tunnel: firewalls are acting as encryptors
+
+- Remote Access VPN: using router or VPN dedicated server
+
+- IPsec (SSL - TLS)
+
+# Attacks
+
+- Reconnaissance, Access, Disruption
+
+- Sniffing / Eavesdropping
+
+- Network scanning: Intrusion Prevention System (it can act against the attack), Intrusion Detection System (just to alert)
+
+- Sunflood
+
+- Teardrop
+
+- DNS Poisoning, Spoofing
+
+- DNS Zone Transfer
+
+- Hyperlink spoofing
+
+- IP spoofing
